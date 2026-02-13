@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Will You Be Mine ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SLIDE 1 -->
+<div class="slide" id="slide1"> 
+
+    <img src="teddy.png" id="teddy" class="teddy">
+
+    <h1>Will you be mine? 💖</h1>
+
+    <h2>
+        Life is an incredible journey <br>
+        I want to spend every single day with you
+    </h2>
+
+    <div class="buttons">
+        <button class="yes" id="yesBtn" onclick="yesClicked()">Yes 💕</button>
+        <button class="no" onclick="noClicked()">No</button>
+    </div>
+
+    <p id="teddyText"></p>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" id="slide2">
+
+    <img src="teddy-couple.png" class="teddyCouple">
+
+    <h1>Happy Valentine Day Betuu! 💍</h1>
+
+    <p class="msg">
+        Every second with you is a celebration 💖<br>
+        You are the spark that makes my world so much brighter ✨
+    </p>
+
+    <button class="giftBtn" onclick="goToSlide3()">See my gifts 🎁</button>
+
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide" id="slide3">
+
+    <h1>Something for you 💝</h1>
+
+    <div class="giftGrid">
+        <div class="giftBox" onclick="openGift(1)">
+            🎁
+            <p>Gift 1</p>
+        </div>
+
+        <div class="giftBox" onclick="openGift(2)">
+            🎁
+            <p>Gift 2</p>
+        </div>
+
+        <div class="giftBox" onclick="openGift(3)">
+            🎁
+            <p>Gift 3</p>
+        </div>
+    </div>
+
+    <button class="finalBtn" onclick="finalClicked()">FINALLY.... 💖</button>
+
+</div>
+
+<div class="slide quizSlide" id="quiz1" style="display:none;">
+
+<div class="quizCard">
+
+<div class="quizTitle">Quiz For You 😘</div>
+
+<div class="quizQuestion">
+Who is the absolute boss in this relationship?
+</div>
+
+<button class="quizOption" onclick="quiz1Answer('you')">
+Obviously You <span>➜</span>
+</button>
+
+<button class="quizOption" onclick="quiz1Answer('me')">
+Me <span>➜</span>
+</button>
+
+<p class="quizMsg" id="quizMsg1"></p>
+
+<button class="quizNext" onclick="goToQuiz2()">Back➜</button>
+
+</div>
+</div>
+<div class="slide quizSlide" id="quiz2" style="display:none;">
+
+<div class="quizCard">
+
+<div class="quizTitle">Quiz For You 😘</div>
+
+<div class="quizQuestion">
+Who fights a lot in this relationship? 😜
+</div>
+
+<button class="quizOption" onclick="quiz2Answer('you')">
+Always You <span>➜</span>
+</button>
+
+<button class="quizOption" onclick="quiz2Answer('none')">
+No One <span>➜</span>
+</button>
+
+<button class="quizOption" onclick="quiz2Answer('me')">
+Me <span>➜</span>
+</button>
+
+<p class="quizMsg" id="quizMsg2"></p>
+
+<button class="quizNext" onclick="goToQuiz3()">Back ➜</button>
+
+</div>
+</div>
+<div class="slide quizSlide" id="quiz3" style="display:none;">
+
+<div class="quizCard">
+
+<div class="quizTitle">Quiz For You 😘</div>
+
+<div class="quizQuestion">
+Where do I plan to spend the rest of my life?
+</div>
+
+<button class="quizOption">
+Noida <span>➜</span>
+</button>
+
+<button class="quizOption" onclick="quiz3Answer('heart')">
+In Your Heart <span>➜</span>
+</button>
+
+<button class="quizOption">
+Mussoorie <span>➜</span>
+</button>
+
+<p class="quizMsg" id="quizMsg3"></p>
+
+<button class="quizNext" onclick="backToGifts()">Back To Gifts 🎁</button>
+
+</div>
+</div>
+<!-- LETTER SLIDE (GIFT 2) -->
+<div class="slide letterSlide" id="letterSlide" style="display:none;">
+
+    <div class="letterCard">
+
+        <h1>Something I Want To Say 💌</h1>
+
+        <div class="letterBox">
+
+            <p>
+          Hello baby,<br>
+
+Sabse pehle main yeh bolna chahta hoon ki maine apni life me kabhi bhi Valentine Day ya Rose Day celebrate nahi kiya. Pata nahi kyun, par is baar dil se mann kiya ki main tumhe ek cute sa surprise du.
+
+Abhi job nahi hai, isliye kuch mehenga gift nahi le paaya. Par jo maine seekha hai, usse maine tumhare liye ek chhota sa gift banaya hai — thoda simple hai, par dil se banaya hai. I really hope tumhe pasand aaye.
+
+Aur haan, mujhse zyada panga mat lena 😄 warna yaad rakhna main relation ka “self-declared boss” hoon… lekin tum meri favourite junior ho jo kabhi kabhi boss ko bhi order de sakti hai 😜
+
+Waise ek secret bataun… agar tum gussa ho jao na, to main turant good boy mode me aa jata hoon 😂
+
+Sach bolu to tum meri life ka happy part ho. Hamesha aise hi smile karti rehna.
+
+
+  
+            </p>
+
+            <p>
+            I hope this day reminds you how valued and appreciated you are. 💖<br> Take Care!!!
+            </p>
+
+        </div>
+
+        <button class="letterBack" onclick="backToGifts()">⬅ Back</button>
+
+    </div>
+
+</div>
+<!-- GIFT 3 SLIDE -->
+<div class="slide" id="gift3Slide" style="display:none;">
+
+    <div class="memoryCard">
+
+        <h2>Look at this cutie 😭</h2>
+
+        <div class="memoryGrid">
+
+            <div class="memoryItem">
+                <img src="pic1.jpg" onclick="openPhoto(this.src)">
+                <p>Sweet Hello</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic2.jpg" onclick="openPhoto(this.src)">
+                <p>True Smile</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic3.jpg"  onclick="openPhoto(this.src)">
+                <p>Perfect Day</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic4.jpg"  onclick="openPhoto(this.src)">
+                <p>Only Us</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic5.jpg"  onclick="openPhoto(this.src)">
+                <p>My Home</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic6.jpg"  onclick="openPhoto(this.src)">
+                <p>Forever Us</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic7.jpg"  onclick="openPhoto(this.src)">
+                <p>1 Night Out</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic8.jpg"  onclick="openPhoto(this.src)">
+                <p>Nani express(Train)</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic9.jpg"  onclick="openPhoto(this.src)">
+                <p>Chill Mood</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic10.jpg"  onclick="openPhoto(this.src)">
+                <p>1 movie</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic11.jpg"  onclick="openPhoto(this.src)">
+                <p>Kempty Fall</p>
+            </div>
+
+            <div class="memoryItem">
+                <img src="pic12.jpg"  onclick="openPhoto(this.src)">
+                <p>Mussoorie(Trip)</p>
+            </div>
+
+        </div>
+
+        <button class="backBtn" onclick="backToGifts()">⬅ Back</button>
+
+    </div>
+
+</div>
+
+<!-- PHOTO POPUP -->
+<div id="photoPopup" onclick="closePhoto()">
+    <img id="popupImg">
+</div>
+
+<div class="hearts"></div>
+
+
+
+<!-- MUSIC -->
+<audio id="bgMusic">
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- FINAL LOVE SLIDE -->
+<div class="slide" id="finalSlide" style="display:none;">
+
+    <div class="foreverCard">
+
+        <h1>You are my forever 🧿❤️!</h1>
+
+        <div class="foreverMedia">
+
+            <!-- OPTION 1 : VIDEO -->
+                <video id="finalVideo" controls autoplay muted playsinline>
+    <source src="forever.mp4" type="video/mp4">
+</video>
+
+            </video>
+
+            <!-- OPTION 2 : IMAGE (agar video nahi hai to use kar) -->
+            <!-- <img src="finalpic.jpg"> -->
+
+        </div>
+
+        <p class="foreverText">
+            I love you more than words can say ❤️ <br>
+            No matter where life takes us, my heart will always choose you. <br>
+            Thank you for being my peace, my smile, my love.
+        </p>
+
+    </div>
+    <div class="whatsappBtnBox">
+    <a href="https://wa.me/918630338879?text=Yes%20I%20will%20be%20your%20Valentine%20my%20duggu%20❤️" target="_blank"> </a>
+        <button class="finalWhatsappBtn">
+            Click here if yes❤️
+        </button>
+</div>
+<!-- Teddy Popup -->
+<div id="teddyPopup" class="teddyPopup">
+    <img src="teddyhug.gif">
+    <h2>Sending you biggest hug 🤗❤️</h2>
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
